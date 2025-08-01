@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            /* align-items: center; */
+        }
+        #container{
+            width: fit-content;
+            margin: auto;
+            margin-top: 140px;
+            padding: 20px;
+            place-items: center;
+            background: rgba(0, 0, 0, 0.174);
+            border-radius: 10px;
+            /* color: white; */
+        }
+        form{
+            place-items: center;
+        }
+        input{
+            padding: 5px;
+            width: 250px;
+        }
+        button{
+            width: 100px;
+            border-radius: 10px;
+            border: none;
+            padding: 5px;
+            background-color: aqua;
+            margin: 10px;
+        }
+        a{
+            color: white;
+        }
+        a:hover{
+            color: blueviolet;
+            transition: 0.5s ease;
+        }
+        
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h2>SIGN UP PAGE</h2>
+        <form action="#">
+            <table>
+                <tr>
+                    <td>
+                        <label for="email">Email: </label>
+                    </td>
+                    <td>
+                        <input type="email" name="email" id="email" placeholder="firstname123@gmail.com">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="password">Password: </label>
+                    </td>
+                    <td>
+                        <input type="password" name="password" id="password">
+                    </td>
+                </tr>
+            </table>
+            <button type="submit" id="submit">Submit</button>
+        </form>
+        <a href="index.html">&lt back</a>
+
+        
+    </div>
+    
+
+
+    <script src="signin.js"></script>
+</body>
+</html>

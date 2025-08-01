@@ -1,0 +1,186 @@
+body{
+    color: white;
+    background: black;
+}
+
+/* #ldpg{
+    background: black;
+} */
+
+nav{
+    display: flex;
+    padding: 10px 80px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2{
+    color: red;
+    font-size: 40px;
+    margin: 0;
+}
+
+button{
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 10px 20px;
+    font-size: 20px;
+}
+
+nav button{
+    font-size: 10px;
+}
+
+input{
+    width: 80%;
+    padding: 15px;
+    background: none;
+    border: 1px grey solid;
+    border-radius: 5px;
+    color: white;
+}
+
+#trending, #features, #faqs, #emailask, footer, #test, #belownav{
+    max-width: 80%;
+    margin: 70px auto;
+}
+
+#trending button{
+    padding: 10px;
+    height: 90px;
+    background-color: rgba(128, 128, 128, 0.411);
+    border-radius: 20px;
+}
+
+#trends{
+    display: flex;
+    overflow-x: scroll;
+}
+#trends::-webkit-scrollbar {
+    display: none;
+}
+
+.trendcard{
+    width: 170px;
+    height: 250px;
+    background-color: grey;
+    margin: 20px;
+    border-radius: 5px;
+    flex-shrink: 0;
+    background-size: cover;
+}
+.trendcard:hover{
+    transform: scale(105%);
+}
+
+.trendcard div{
+    font-size: 100px;
+    font-weight: 800;
+    -webkit-text-stroke: 2px white;
+    text-shadow: 2px 2px 40px rgb(247, 239, 239);
+    color: black;
+    margin-left: -20px;
+    transform: translateY(120%);
+    box-shadow: inset;
+}
+
+#featurelist{
+    display: flex;
+    gap: 15px;
+    margin: 5px;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.featurecards{
+    width: 190px;
+    height: 300px;
+    padding: 0 20px;
+    background-image: linear-gradient(to bottom right,rgb(0, 0, 70), rgb(67, 0, 67));
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+/* #faqlist{
+    margin: auto;
+    background-color: blue;
+} */
+.faqcard{
+    width: 100%;
+    background-color: blue;
+}
+
+.faqques{
+    padding: 10px 20px 0 20px;
+    background-color: rgb(53, 53, 53);
+    flex-shrink: 0;
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0 0 0;
+}
+
+.faqques button{
+    background: none;
+    font-size: 40px;
+    padding: 10px;
+}
+
+.faqans{
+    padding: 0 40px 10px 40px;
+    background-color: rgb(53, 53, 53);
+    display: flex;
+}
+
+.hidediv{
+    /* transition: ease-in-out 0.2s; */
+    display: none;
+}
+.invisiblediv{
+    visibility: hidden;
+}
+
+#emailask{
+    text-align: center;
+    /* margin-top: 70px; */
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+#subemailask{
+    display: flex;
+    gap: 20px;
+    max-width: 80%;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+footer{
+    margin-bottom: 150px;
+}
+
+footer a{
+    margin-top: 30px;
+}
+
+#linkflexed{
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 40px;
+}
+
+a{
+    color: rgb(170, 169, 169);
+}
+
+select{
+    padding: 10px 15px;
+    margin: 30px 0;
+}
+option{
+    background: black;
+}
